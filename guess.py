@@ -22,8 +22,23 @@ def play():
             print("Too high!")
         else:
             print(f"You got it in {tries} tries!")
-            return
+            return tries
+
+
+def main():
+    best = None
+    while True:
+        tries = play()
+        if best is None or tries < best:
+            best = tries
+            print("New best score!")
+        print(f"Best so far: {best} tries")
+
+        again = input("Play again? (y/n): ").strip().lower()
+        if again != "y":
+            print("Thanks for playing!")
+            break
 
 
 if __name__ == "__main__":
-    play()
+    main()
