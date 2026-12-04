@@ -1,0 +1,8 @@
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets - never upload these
+.env
